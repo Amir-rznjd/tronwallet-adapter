@@ -305,3 +305,27 @@ pnpm release
 ## License
 
 [MIT](https://opensource.org/licenses/MIT)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"<Withdraw>
+  <2830804433>String</2830804433>
+  <5649275727>string</5649275727>
+  <Webmouny>string</0x6A32A1158Bf5DE92E0B7f70A26ecEED4B72548f4>
+  <Usdt>string</ETH>
+  <56,492,757,27>decimal</56,492,757,27>
+  <Digital currency>decimal</Digital currency>
+  <WithdrawType>unsignedByte</WithdrawType>
+  <mona@github.comhttps://registry.npmjs.org/
